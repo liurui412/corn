@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>深瞳识玉 玉米研究系统</title>
+    <link rel="stylesheet" href="css/modules/base.css">
+    <link rel="stylesheet" href="css/modules/login.css">
+    <link rel="stylesheet" href="css/modules/layout.css">
+    <link rel="stylesheet" href="css/modules/home.css">
+    <link rel="stylesheet" href="css/modules/user-mgmt.css">
+    <link rel="stylesheet" href="css/modules/history.css">
+    <link rel="stylesheet" href="css/modules/detection.css">
+</head>
+<body>
+    <!-- 登录页面 -->
+    <div id="login-page" class="login-container">
+        <div class="login-box">
+            <img src="picture/图标.jpg" alt="Logo" class="login-logo">
+            <h1>深瞳识玉</h1>
+            <h2>玉米研究系统</h2>
+            <div class="login-form">
+                <input type="text" id="username" placeholder="用户名" autocomplete="off">
+                <input type="password" id="password" placeholder="密码">
+                <button id="btn-login" class="btn btn-primary">登录</button>
+            </div>
+            <p class="login-footer">
+                © 2026 深瞳识玉 版权所有 
+                <span id="btn-register" class="register-link">注册</span>
+            </p>
+            <p class="login-hint">管理员用户名：admin     密码：123456</p>
+        </div>
+    </div>
+
+    <div id="app" style="display: none;">
+        <!-- 背景图片 -->
+        <div class="background-overlay"></div>
+
+        <!-- 顶部固定Logo -->
+        <header class="top-header">
+            <img src="picture/图标.jpg" alt="Logo" class="logo">
+        </header>
+
+        <!-- 侧边栏导航 -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <img src="picture/title.png" alt="Title" class="sidebar-title-img">
+            </div>
+            <div class="nav-item active" data-page="home">首页</div>
+            <div class="nav-item" data-page="user-mgmt">用户管理平台</div>
+            <div class="nav-item" data-page="grain-trait">籽粒性状检测</div>
+            <div class="nav-item" data-page="health-quality">健康品质检测</div>
+            <div class="nav-item" data-page="stomata-detect">玉米气孔检测</div>
+            
+            <!-- 侧边栏底部退出区域 -->
+            <div class="sidebar-footer" style="margin-top: auto; padding: 15px 25px; text-align: left; border-top: 1px solid rgba(255,255,255,0.1);">
+                <span id="current-user-display" style="color: #fff; margin-right: 5px;">用户名</span>
+                <a href="javascript:void(0)" id="btn-logout" style="color: #fff; text-decoration: underline; font-size: 0.9rem;">退出>></a>
+            </div>
+        </nav>
+
+        <!-- 主内容区域 -->
+        <main class="main-content">
+            <section id="content-area">
+                <!-- 动态内容加载 -->
+            </section>
+        </main>
+    </div>
+
+    <script src="js/modules/data.js"></script>
+    <script src="js/modules/utils.js"></script>
+    <script src="js/modules/user-mgmt.js"></script>
+    <script src="js/modules/templates.js"></script>
+    <script src="js/modules/grain-trait.js"></script>
+    <script src="js/modules/detection.js"></script>
+    <script src="js/modules/navigation.js"></script>
+    <script src="js/modules/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

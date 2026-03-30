@@ -1,0 +1,149 @@
+/* 首页样式 */
+.home-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding-top: 40px;
+}
+
+.main-title {
+    font-size: 2.5rem;
+    color: #8b4513; /* 深棕色，类似玉米须或烤玉米 */
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+    margin-bottom: 20px;
+}
+
+/* 3D 轮播图 */
+.carousel-container-3d {
+    width: 100%;
+    height: 350px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+    margin-bottom: 40px;
+}
+
+.carousel-item-3d {
+    position: absolute;
+    width: 500px;
+    height: 300px;
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+    border-radius: 20px;
+    overflow: hidden;
+    user-select: none;
+    background: transparent;
+}
+
+.carousel-item-3d img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* 状态样式 */
+.carousel-item-3d.active {
+    transform: translateZ(200px);
+    z-index: 10;
+    opacity: 1;
+}
+
+.carousel-item-3d.prev {
+    transform: translateX(-250px) translateZ(0) rotateY(30deg) scale(0.8);
+    z-index: 5;
+    opacity: 0.6;
+}
+
+.carousel-item-3d.next {
+    transform: translateX(250px) translateZ(0) rotateY(-30deg) scale(0.8);
+    z-index: 5;
+    opacity: 0.6;
+}
+
+.carousel-item-3d.hidden {
+    transform: translateZ(-200px);
+    opacity: 0;
+    z-index: 0;
+}
+
+/* 圆形卡片 */
+.round-cards {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.round-card {
+    width: 180px;
+    height: 180px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #8b4513;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.round-card:hover {
+    transform: scale(1.1);
+}
+
+.round-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.round-card .highlight {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* 系统核心功能文字内容 */
+.core-functions {
+    width: 85%;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+    color: #5d4037;
+    margin-bottom: 60px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #8b4513;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--primary-color);
+    margin: 10px auto;
+    border-radius: 2px;
+}
+
+.function-content p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.function-content p strong {
+    color: var(--primary-color);
+    font-size: 1.15rem;
+}
